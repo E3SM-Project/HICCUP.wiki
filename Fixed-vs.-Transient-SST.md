@@ -12,10 +12,6 @@ We can come to a similar conclusion by looking at the RMSE of several typical fi
 
 ![image](https://user-images.githubusercontent.com/9679059/208729665-c4fc0086-a5a0-462d-9f49-e55002a16cb6.png)
 
-Alternatively, we can look at the anomaly correlation coefficient (ACC) metric...
-
-`< add ACC fig here >`
-
 Another thing to consider is the size of the data. For a typical ne30pg2 experiment the size of one year of SST and sea ice data is comparable to the size of the atmospheric initial condition file. I've copied some file sizes from example files produced by HICCUP below to illustrate this:
 
 ```
